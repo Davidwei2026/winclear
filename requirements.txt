@@ -1,0 +1,16 @@
+# Windows 临时文件清理工具依赖
+# Python 版本: 3.8+
+
+# 核心依赖
+# tkinter 为 Python 内置，无需安装
+
+# 打包工具
+pyinstaller>=6.0.0
+pyinstaller-hooks-contrib>=2023.0
+
+# 可选：日志分析（如果需要更高级的日志处理）
+# colorlog>=6.0.0
+
+# 注意：Windows 系统无需额外依赖
+# 如需调试可安装：
+# pytest>=7.0.0
